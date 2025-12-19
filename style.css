@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(#a75073,#ffaa9c);
+}
+
+.flexbox{
+    display: flex;
+    height: 100vh;
+    margin: auto;
+    box-sizing: border-box;
+    flex-flow: row wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.flexbox__items{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #415793,#b0d0ff);
+    flex-basis: 200px;
+    flex-grow: 1;
+    background: url(img/fotito\ mia.jpeg);
+    background-position: center;
+    background-size: cover;
+}
